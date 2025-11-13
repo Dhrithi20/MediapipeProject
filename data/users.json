@@ -1,0 +1,20 @@
+{
+  "dhrithimgowda20@gmail.com": {
+    "name": "Dhrithi",
+    "password_hash": "scrypt:32768:8:1$FSklGSZ5r1oaykFX$759584d6a915ea44c67da71b08144e1026093ce46abfe6a03528922dfd85df00df13b82a262920ca60e8166b2e22543a788c5c7d77cfa2bba1f1e1557c00576c",
+    "goal": "maintenance"
+  },
+  "dhr@gmail.com": {
+    "name": "Dhrithi M Gowda",
+    "password_hash": "scrypt:32768:8:1$iBdiIe99qsQUi7qe$1828cb0dd1be3fb6a241f3c47195252d3c58c440e2afcdfcaaa4e84b337234b5575e4f44a7d8ba23af57f3a83d2f4391b5d240dedadd43ca318f5069ab9420ef",
+    "goal": "weight loss"
+  },
+  "dhru@gmail.com": {
+    "name": "dhru",
+    "password_hash": "scrypt:32768:8:1$Yh9xLP9tTmDEEg6X$50606182b9dcca1bb50c5f19966ff44be0346ced40baf0f7a673b7db063ceb4f7dc0755167826d9d435f805467270568949e07f56d6342243ee51c0d70701652",
+    "goal": "weight loss",
+    "height_cm": 167.6,
+    "weight_kg": 101.0,
+    "bmi": 36.0
+  }
+}

@@ -1,0 +1,34 @@
+{% extends "base.html" %} {% block content %}
+<div class="text-center mb-5">
+  <h1 class="display-5">AI Fitness Posture Corrector</h1>
+  <p class="text-muted">
+    Welcome {{ name }}! Choose an activity to begin your real-time coaching
+    session.
+  </p>
+</div>
+
+<div class="row g-4 workout-grid">
+  {% for workout in workouts %}
+  <div class="col-md-6 col-lg-3">
+    <div class="card h-100 p-3 d-flex flex-column justify-content-between">
+      <div>
+        <h4>{{ workout.title }}</h4>
+        <p class="text-muted small mb-4">{{ workout.description }}</p>
+      </div>
+      <a
+        class="btn btn-primary w-100"
+        href="{{ url_for('workout', exercise=workout.id) }}"
+      >
+        Start {{ workout.title.split()[0] }}
+      </a>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="text-center mt-5">
+  <a class="btn btn-outline-light px-5 py-2" href="{{ url_for('diet_plan') }}">
+    View Personalized Diet Plans
+  </a>
+</div>
+{% endblock %}

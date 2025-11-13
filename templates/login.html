@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-5">
+    <div class="card p-4">
+      <h2 class="text-center mb-4">Welcome Back</h2>
+      <form method="POST" action="{{ url_for('login') }}">
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <a href="{{ url_for('forgot_password') }}" class="text-decoration-none">Forgot password?</a>
+          <a href="{{ url_for('signup') }}" class="text-decoration-none">Create account</a>
+        </div>
+        <button type="submit" class="btn btn-primary w-100 py-2">Login</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+

@@ -1,0 +1,167 @@
+/* =========================================================
+   🌟 DARK, MODERN FITNESS BACKGROUND (No doodles)
+   ========================================================= */
+.bg-gym {
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #e2e8f0;
+  background: linear-gradient(135deg, #0f141b 0%, #1a2230 50%, #1c2635 100%);
+  background-attachment: fixed;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Soft neon glow (very subtle, not bright) */
+.bg-gym::before,
+.bg-gym::after {
+  content: "";
+  position: fixed;
+  width: 110vmax;
+  height: 110vmax;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(0, 225, 255, 0.07) 0%,
+    transparent 70%
+  );
+  opacity: 0.4;
+  animation: slowRotate 45s linear infinite;
+  pointer-events: none;
+}
+
+.bg-gym::after {
+  background: radial-gradient(
+    circle,
+    rgba(255, 0, 150, 0.06) 0%,
+    transparent 70%
+  );
+  animation-duration: 65s;
+}
+
+@keyframes slowRotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* =========================================================
+   🌟 NAVBAR (Dark glass look)
+   ========================================================= */
+.navbar {
+  background: rgba(15, 20, 30, 0.78) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(100, 200, 255, 0.15);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+  color: #94a3b8 !important;
+}
+
+.navbar .nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+/* =========================================================
+   🌟 CARDS (Dark + Clean Shadow)
+   ========================================================= */
+.card {
+  background: rgba(20, 28, 40, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 1.3rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  color: #cdd4e0;
+}
+
+.card h1,
+.card h2,
+.card h3 {
+  color: #e5e9f0;
+}
+
+/* =========================================================
+   🌟 BUTTONS (Neon Fitness Style)
+   ========================================================= */
+.btn-primary {
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: white;
+  border: none;
+  box-shadow: 0 8px 18px rgba(14, 165, 233, 0.4);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #e2e8f0;
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================================
+   🌟 DIET ITEMS (Dark Glass Panels)
+   ========================================================= */
+.diet-item {
+  background: rgba(30, 40, 55, 0.75);
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: #d9e1ea;
+}
+
+/* =========================================================
+   🌟 CAMERA / VIDEO BOX
+   ========================================================= */
+.video-wrapper {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 2px solid rgba(56, 189, 248, 0.35);
+  background: rgba(12, 18, 28, 0.85);
+  box-shadow: 0 15px 30px rgba(8, 12, 20, 0.85);
+}
+
+/* =========================================================
+   🌟 WORKOUT CARDS (Hover Lift)
+   ========================================================= */
+.workout-grid .card {
+  background: rgba(26, 34, 46, 0.97);
+  transition: 0.25s ease;
+}
+
+.workout-grid .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 200, 255, 0.2);
+}
+
+/* =========================================================
+   🌟 METRIC TILES (Neon Numbers)
+   ========================================================= */
+.metric-tile {
+  background: rgba(17, 24, 39, 0.85);
+  border-radius: 1rem;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  padding: 1.3rem 1.5rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.metric-tile .label {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.metric-tile .value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
